@@ -1,3 +1,16 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796504656
+::res://::1796513711
 icon.svg::CompressedTexture2D::8200304958287629692::1796503850::1796504656::1::::<><><>0<>0<>a08ace5dca38b35efbfcb16de21c39e6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main.tscn::PackedScene::8577323254621577839::1796513658::0::1::::<><><>0<>0<><>::uid://b172wq3t46muq::::res://player.tscn<>uid://do3j3bhosvgxo::::res://icon.svg
+player.tscn::PackedScene::4279070237213843856::1796513711::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png
+::res://assets/::1796513711
+::res://assets/Pink Man/::1796504818
+Double Jump (32x32).png::CompressedTexture2D::8226586577126342239::1760988367::1796513711::1::::<><><>0<>0<>842870461451ef2482f2e65b7e2dc557<>res://.godot/imported/Double Jump (32x32).png-0cd93a9cacc34892d84a33b5d15627a5.ctex::
+Fall (32x32).png::CompressedTexture2D::5506078246132491808::1760988367::1796513711::1::::<><><>0<>0<>24e5daf268aa57366382d6210631813a<>res://.godot/imported/Fall (32x32).png-c12f0133a7970ac70dbeb6cfd1ec4014.ctex::
+Hit (32x32).png::CompressedTexture2D::7342490502386668821::1760988367::1796513711::1::::<><><>0<>0<>48ba65f313415656022b5fc675d3b615<>res://.godot/imported/Hit (32x32).png-58f45047c3d7613fb920d9c54ce965b1.ctex::
+Idle (32x32).png::CompressedTexture2D::4806701748611472165::1760988367::1796513711::1::::<><><>0<>0<>ff3f433eaae3fb0439fcc084babaa30a<>res://.godot/imported/Idle (32x32).png-e3d08a8d27bea0ff16b73ad238f1f37f.ctex::
+Jump (32x32).png::CompressedTexture2D::8706045203307449620::1760988367::1796513711::1::::<><><>0<>0<>16c8842a690d335d01c9ab4fb92521f9<>res://.godot/imported/Jump (32x32).png-276cea9a8a3c170df50d971a9bcf88f8.ctex::
+Run (32x32).png::CompressedTexture2D::8306826998052450068::1760988367::1796513711::1::::<><><>0<>0<>b48d5301f0e1760b325d5ea4f165ba73<>res://.godot/imported/Run (32x32).png-6ab18610bde4545f57bc2f54c21a566f.ctex::
+Wall Jump (32x32).png::CompressedTexture2D::1130335727090344425::1760988367::1796513711::1::::<><><>0<>0<>b6dc551c032f244cc02c44a853b6fb4d<>res://.godot/imported/Wall Jump (32x32).png-09e00a58f5a27f128c3a73547b484dbf.ctex::
+::res://scripts/::1796513559
+player.gd::GDScript::7193863424748197211::1796513559::0::1::::<>CharacterBody2D<><>0<>0<><>::
