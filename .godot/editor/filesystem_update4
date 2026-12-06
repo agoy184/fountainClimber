@@ -1,3 +1,4 @@
 res://player.tscn
 res://main.tscn
 res://scripts/player.gd
+res://level_root.tscn
