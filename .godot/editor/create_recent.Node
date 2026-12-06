@@ -1,7 +1,10 @@
-TileMapLayer
+Timer
 CollisionShape2D
+AnimatedSprite2D
+Area2D
+TextureRect
+TileMapLayer
 Sprite2D
 StaticBody2D
 Node
-AnimatedSprite2D
 CharacterBody2D
