@@ -1,30 +1,32 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796531928
+::res://::1796622628
 icon.svg::CompressedTexture2D::8200304958287629692::1796503850::1796504656::1::::<><><>0<>0<>a08ace5dca38b35efbfcb16de21c39e6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+level_root.tscn::PackedScene::8721412662180458860::1796622636::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://dd3howblimxvy::::res://crab.tscn
 main.tscn::PackedScene::8577323254621577839::1796513658::0::1::::<><><>0<>0<><>::uid://b172wq3t46muq::::res://player.tscn<>uid://do3j3bhosvgxo::::res://icon.svg
-player.tscn::PackedScene::4279070237213843856::1796527847::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png
-level_root.tscn::PackedScene::8721412662180458860::1796527537::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn
+player.tscn::PackedScene::4279070237213843856::1796532062::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png
+shrimp.tscn::PackedScene::7428082336740594750::1796622628::0::1::::<><><>0<>0<><>::uid://drnwhg8arat2t::::res://shrimp.gd<>uid://chjwoimfy4bvp::::res://assets/Crab Enemy Camacebra Games/Idle/Crab1.png<>uid://b2p3scmy51l6o::::res://assets/Crab Enemy Camacebra Games/Idle/Crab2.png<>uid://rbjn3pajurye::::res://assets/Crab Enemy Camacebra Games/Idle/Crab3.png<>uid://bnm4bpaf6b5ox::::res://assets/Crab Enemy Camacebra Games/Idle/Crab4.png<>uid://cdd2e70awxkwy::::res://assets/Crab Enemy Camacebra Games/Idle/Crab5.png
+shrimp.gd::GDScript::8380657944268214469::1796622182::0::1::::<>Area2D<><>0<>0<><>::
 ::res://assets/::1796531928
 Blue.png::CompressedTexture2D::1687068473698919649::1761055499::1796526260::1::::<><><>0<>0<>b97368af8fa46ddcaa7640a7836e3013<>res://.godot/imported/Blue.png-978c2f438115a6dc4114d5ee0284cb47.ctex::
 ::res://assets/Crab Enemy Camacebra Games/::1796531933
 Read me before use.txt::TextFile::-1::1591125046::0::1::::<><><>0<>0<><>::
-::res://assets/Crab Enemy Camacebra Games/Attack/::1591125586
+::res://assets/Crab Enemy Camacebra Games/Attack/::1796531934
 Crab_Attack1.png::CompressedTexture2D::5484294592863188285::1581660696::1796531934::1::::<><><>0<>0<>b85d1f2353e495968cc8581acc8af546<>res://.godot/imported/Crab_Attack1.png-3bb233a331f3afdcb44fdbce7170f5a4.ctex::
 Crab_Attack2.png::CompressedTexture2D::4099261094136855981::1581660696::1796531934::1::::<><><>0<>0<>1db5ba442a6d6b86f8bf242a79e1f638<>res://.godot/imported/Crab_Attack2.png-9646e732a26af79e2b4bf2be6d3ef64f.ctex::
 Crab_Attack3.png::CompressedTexture2D::8697042139523828990::1581660696::1796531934::1::::<><><>0<>0<>5fa1a4a285eaa05c3b966b74f7ee0c77<>res://.godot/imported/Crab_Attack3.png-68229871eb179a9d3da447a80f9a6847.ctex::
 Crab_Attack4.png::CompressedTexture2D::2761576752277841138::1581660696::1796531934::1::::<><><>0<>0<>b6a13d50cfbfa3f6f656744dcb66f907<>res://.godot/imported/Crab_Attack4.png-644cb8fc3edbf64c8630573ff36f10bc.ctex::
-::res://assets/Crab Enemy Camacebra Games/Attack/AttackDown/::1591125592
+::res://assets/Crab Enemy Camacebra Games/Attack/AttackDown/::1796531934
 Crab_AttackDown1.png::CompressedTexture2D::1487361599411728446::1581840932::1796531934::1::::<><><>0<>0<>9414f71253026c7e2afe17340ddf7f6b<>res://.godot/imported/Crab_AttackDown1.png-c357c785db24ab4485e9aeabce7f9c67.ctex::
 Crab_AttackDown2.png::CompressedTexture2D::6840906145795253931::1581840932::1796531934::1::::<><><>0<>0<>8756c3492d0f700cdb07081a2008438a<>res://.godot/imported/Crab_AttackDown2.png-dcb944cb5375f060daabe81065f08030.ctex::
 Crab_AttackDown3.png::CompressedTexture2D::1146111684899910590::1581840932::1796531934::1::::<><><>0<>0<>0e30069aa462a997ac0d921cef85ce49<>res://.godot/imported/Crab_AttackDown3.png-e1aa81c15a36d69de0f44c9443837e26.ctex::
 Crab_AttackDown4.png::CompressedTexture2D::5113563648398004811::1581840932::1796531934::1::::<><><>0<>0<>8c62ebd002408e21f4f1183eae019ca2<>res://.godot/imported/Crab_AttackDown4.png-b669cdec71fa9650f9173e7afcb11e34.ctex::
-::res://assets/Crab Enemy Camacebra Games/Idle/::1591124658
+::res://assets/Crab Enemy Camacebra Games/Idle/::1796531934
 Crab1.png::CompressedTexture2D::5284103886579342565::1591123510::1796531934::1::::<><><>0<>0<>1aade17dd451b799fd53752db9651054<>res://.godot/imported/Crab1.png-e9d6766c2319aee924640523c87cc8ea.ctex::
 Crab2.png::CompressedTexture2D::4314217473034550408::1591123510::1796531934::1::::<><><>0<>0<>cc6d29a97cd0581dd869faba0b282a26<>res://.godot/imported/Crab2.png-0954f694a78131e7e6036d5c3bf06ea9.ctex::
 Crab3.png::CompressedTexture2D::1195845881694975976::1591123510::1796531934::1::::<><><>0<>0<>b7f87bf59bebbee82ee5da4604539ccc<>res://.godot/imported/Crab3.png-bc46c5726fb0df92ac458b5cf1b3d798.ctex::
 Crab4.png::CompressedTexture2D::3325411550739301891::1591123510::1796531934::1::::<><><>0<>0<>cc0dccd884274f4ad04b4a11538f34e0<>res://.godot/imported/Crab4.png-201cc13f7870181fe74b7af4d65bd4bf.ctex::
 Crab5.png::CompressedTexture2D::4991249252940423428::1591123510::1796531934::1::::<><><>0<>0<>43f3b33db61a0dd78960a43e4442b59b<>res://.godot/imported/Crab5.png-5d19c266322acadb4034695ba592c01d.ctex::
-::res://assets/Crab Enemy Camacebra Games/Moving/::1591125426
+::res://assets/Crab Enemy Camacebra Games/Moving/::1796531934
 CrabMoving1.png::CompressedTexture2D::622723230614170587::1581483270::1796531934::1::::<><><>0<>0<>e413739a5aa3535fc8c3e680971df1c1<>res://.godot/imported/CrabMoving1.png-0f0794bb64099cd60d0e43b2ea74d76c.ctex::
 CrabMoving2.png::CompressedTexture2D::4175364778424592871::1581483270::1796531934::1::::<><><>0<>0<>cf8fa2880623ef78243edd3aeda237e2<>res://.godot/imported/CrabMoving2.png-8cab108af4e4406931b011b644e85b67.ctex::
 CrabMoving3.png::CompressedTexture2D::8886255508678892770::1581483270::1796531934::1::::<><><>0<>0<>e9022622850c6b69fab2e0986825dd6a<>res://.godot/imported/CrabMoving3.png-b9e0b9178ef412dab2462db41ba450dc.ctex::

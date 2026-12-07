@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ybh1hukuoq6t" path="res://assets/Blue.png" id="1_4d4qa"]
 [ext_resource type="Texture2D" uid="uid://t36t34exrfv3" path="res://assets/Tilemap/Terrain (16x16).png" id="1_qayhv"]
 [ext_resource type="PackedScene" uid="uid://b172wq3t46muq" path="res://player.tscn" id="2_ndhg3"]
-[ext_resource type="PackedScene" uid="uid://dd3howblimxvy" path="res://crab.tscn" id="4_e5u8s"]
+[ext_resource type="PackedScene" uid="uid://dd3howblimxvy" path="res://shrimp.tscn" id="4_e5u8s"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ndhg3"]
 texture = ExtResource("1_qayhv")
@@ -185,8 +185,5 @@ tile_set = SubResource("TileSet_327gu")
 [node name="Player" parent="." unique_id=2014485766 instance=ExtResource("2_ndhg3")]
 position = Vector2(111, 72)
 
-[node name="Crab" parent="." unique_id=1903745922 instance=ExtResource("4_e5u8s")]
-position = Vector2(386, 596)
-
-[node name="Crab2" parent="." unique_id=554325995 instance=ExtResource("4_e5u8s")]
-position = Vector2(523, 405)
+[node name="Shrimp" parent="." unique_id=1903745922 instance=ExtResource("4_e5u8s")]
+position = Vector2(945, 594)
