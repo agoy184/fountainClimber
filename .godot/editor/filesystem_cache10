@@ -1,11 +1,12 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796622628
+::res://::1796712103
+crab.tscn::PackedScene::3564613857930211038::1796622823::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::8200304958287629692::1796503850::1796504656::1::::<><><>0<>0<>a08ace5dca38b35efbfcb16de21c39e6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-level_root.tscn::PackedScene::8721412662180458860::1796622636::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://dd3howblimxvy::::res://crab.tscn
+level_root.tscn::PackedScene::8721412662180458860::1796622726::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://dd3howblimxvy::::res://shrimp.tscn
 main.tscn::PackedScene::8577323254621577839::1796513658::0::1::::<><><>0<>0<><>::uid://b172wq3t46muq::::res://player.tscn<>uid://do3j3bhosvgxo::::res://icon.svg
 player.tscn::PackedScene::4279070237213843856::1796532062::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png
-shrimp.tscn::PackedScene::7428082336740594750::1796622628::0::1::::<><><>0<>0<><>::uid://drnwhg8arat2t::::res://shrimp.gd<>uid://chjwoimfy4bvp::::res://assets/Crab Enemy Camacebra Games/Idle/Crab1.png<>uid://b2p3scmy51l6o::::res://assets/Crab Enemy Camacebra Games/Idle/Crab2.png<>uid://rbjn3pajurye::::res://assets/Crab Enemy Camacebra Games/Idle/Crab3.png<>uid://bnm4bpaf6b5ox::::res://assets/Crab Enemy Camacebra Games/Idle/Crab4.png<>uid://cdd2e70awxkwy::::res://assets/Crab Enemy Camacebra Games/Idle/Crab5.png
 shrimp.gd::GDScript::8380657944268214469::1796622182::0::1::::<>Area2D<><>0<>0<><>::
+shrimp.tscn::PackedScene::7428082336740594750::1796622628::0::1::::<><><>0<>0<><>::uid://drnwhg8arat2t::::res://shrimp.gd<>uid://chjwoimfy4bvp::::res://assets/Crab Enemy Camacebra Games/Idle/Crab1.png<>uid://b2p3scmy51l6o::::res://assets/Crab Enemy Camacebra Games/Idle/Crab2.png<>uid://rbjn3pajurye::::res://assets/Crab Enemy Camacebra Games/Idle/Crab3.png<>uid://bnm4bpaf6b5ox::::res://assets/Crab Enemy Camacebra Games/Idle/Crab4.png<>uid://cdd2e70awxkwy::::res://assets/Crab Enemy Camacebra Games/Idle/Crab5.png
 ::res://assets/::1796531928
 Blue.png::CompressedTexture2D::1687068473698919649::1761055499::1796526260::1::::<><><>0<>0<>b97368af8fa46ddcaa7640a7836e3013<>res://.godot/imported/Blue.png-978c2f438115a6dc4114d5ee0284cb47.ctex::
 ::res://assets/Crab Enemy Camacebra Games/::1796531933
