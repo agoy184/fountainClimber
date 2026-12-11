@@ -1,16 +1,20 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796951074
+::res://::1796959107
 crab.gd::GDScript::1055666434817417362::1796950391::0::1::::<>CharacterBody2D<><>0<>0<><>::
-crab.tscn::PackedScene::3564613857930211038::1796951074::0::1::::<><><>0<>0<><>::uid://pbmw31gq12tq::::res://crab.gd<>uid://i4wfpxj6ru6v::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving1.png<>uid://b0qtwa678hjfr::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving2.png<>uid://dyutlhntaxm0i::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving3.png<>uid://b6ubym78450to::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving4.png
+crab.tscn::PackedScene::3564613857930211038::1796951757::0::1::::<><><>0<>0<><>::uid://pbmw31gq12tq::::res://crab.gd<>uid://i4wfpxj6ru6v::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving1.png<>uid://b0qtwa678hjfr::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving2.png<>uid://dyutlhntaxm0i::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving3.png<>uid://b6ubym78450to::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving4.png
 icon.svg::CompressedTexture2D::8200304958287629692::1796503850::1796504656::1::::<><><>0<>0<>a08ace5dca38b35efbfcb16de21c39e6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-level_root.tscn::PackedScene::8721412662180458860::1796951047::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://dd3howblimxvy::::res://shrimp.tscn<>uid://bq1yw042pvwy5::::res://crab.tscn
+level_root.tscn::PackedScene::8721412662180458860::1796958743::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://dd3howblimxvy::::res://shrimp.tscn<>uid://bq1yw042pvwy5::::res://crab.tscn<>uid://rbprvu266g3k::::res://assets/Fountain Climber Theme (With Start of B Section).mp3
 main.tscn::PackedScene::8577323254621577839::1796513658::0::1::::<><><>0<>0<><>::uid://b172wq3t46muq::::res://player.tscn<>uid://do3j3bhosvgxo::::res://icon.svg
-player.tscn::PackedScene::4279070237213843856::1796532062::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png
+player.tscn::PackedScene::4279070237213843856::1796958644::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png
+exit.tscn::PackedScene::1871298359499700627::1796959107::0::1::::<><><>0<>0<><>::
 shrimp.gd::GDScript::8380657944268214469::1796950951::0::1::::<>Area2D<><>0<>0<><>::
 shrimp.tscn::PackedScene::7428082336740594750::1796622628::0::1::::<><><>0<>0<><>::uid://drnwhg8arat2t::::res://shrimp.gd<>uid://chjwoimfy4bvp::::res://assets/Crab Enemy Camacebra Games/Idle/Crab1.png<>uid://b2p3scmy51l6o::::res://assets/Crab Enemy Camacebra Games/Idle/Crab2.png<>uid://rbjn3pajurye::::res://assets/Crab Enemy Camacebra Games/Idle/Crab3.png<>uid://bnm4bpaf6b5ox::::res://assets/Crab Enemy Camacebra Games/Idle/Crab4.png<>uid://cdd2e70awxkwy::::res://assets/Crab Enemy Camacebra Games/Idle/Crab5.png
-::res://assets/::1796951365
+::res://assets/::1796959207
 Blue.png::CompressedTexture2D::1687068473698919649::1761055499::1796526260::1::::<><><>0<>0<>b97368af8fa46ddcaa7640a7836e3013<>res://.godot/imported/Blue.png-978c2f438115a6dc4114d5ee0284cb47.ctex::
 Fountain Climber Theme (With Start of B Section).mp3::AudioStreamMP3::1196216968144341026::1796951336::1796951370::1::::<><><>0<>0<>9be75445d9a0bb34706c4f5eb1b577df<>res://.godot/imported/Fountain Climber Theme (With Start of B Section).mp3-1fd421eb05ad50359b9a0d740d836db4.mp3str::
+::res://assets/Collectibles/::1762088247
+Apple.png::CompressedTexture2D::1117329905003810721::1761061615::1796959209::1::::<><><>0<>0<>7e06e5ee133c3d6e8bd0ed25ca587d60<>res://.godot/imported/Apple.png-a5ac72dd638779b62483f55c71fe028b.ctex::
+Collected.png::CompressedTexture2D::7597559252809420456::1761062185::1796959209::1::::<><><>0<>0<>22306436bd84789f410a61e108e7460b<>res://.godot/imported/Collected.png-b25bcc61836f8b9994183d197918b39b.ctex::
 ::res://assets/Crab Enemy Camacebra Games/::1796531933
 Read me before use.txt::TextFile::-1::1591125046::0::1::::<><><>0<>0<><>::
 ::res://assets/Crab Enemy Camacebra Games/Attack/::1796531934

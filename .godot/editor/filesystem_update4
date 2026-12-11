@@ -1,3 +1,6 @@
 res://level_root.tscn
 res://shrimp.gd
 res://crab.tscn
+res://player.tscn
+res://apple.tscn
+res://apple.gd

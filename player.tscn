@@ -243,20 +243,20 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dw050"]
-size = Vector2(59, 63)
+size = Vector2(30.5, 38.25)
 
 [node name="Player" type="CharacterBody2D" unique_id=2014485766]
 script = ExtResource("1_2hs0m")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=376682232]
 texture_filter = 1
-position = Vector2(28, 23.000002)
-scale = Vector2(2.5312502, 2.5312502)
+position = Vector2(14, 13)
+scale = Vector2(1.4531251, 1.4932112)
 sprite_frames = SubResource("SpriteFrames_327gu")
 animation = &"idle"
 autoplay = "idle"
 frame_progress = 0.8174339
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1328012412]
-position = Vector2(29, 31)
+position = Vector2(14.75, 17.875)
 shape = SubResource("RectangleShape2D_dw050")
