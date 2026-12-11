@@ -41,9 +41,11 @@ target_position = Vector2(0, 15.5)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1711939765]
 texture_filter = 1
+position = Vector2(0, 4.5)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_327gu")
-frame_progress = 0.8006432
+autoplay = "default"
+frame_progress = 0.2380883
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1667219850]
 scale = Vector2(2, 2)
