@@ -165,6 +165,20 @@ texture = ExtResource("1_qayhv")
 physics_layer_0/collision_layer = 1
 sources/1 = SubResource("TileSetAtlasSource_ndhg3")
 
+[sub_resource type="Theme" id="Theme_327gu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ye8r"]
+bg_color = Color(0.08235294, 0.79607844, 0.88235295, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+shadow_size = 5
+
 [node name="LevelRoot" type="Node2D" unique_id=1429267462]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1019167790]
@@ -198,3 +212,16 @@ position = Vector2(556, 441)
 [node name="Music" type="AudioStreamPlayer2D" parent="." unique_id=756484593]
 stream = ExtResource("6_oufh0")
 autoplay = true
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=997666524]
+
+[node name="ScorePanel" type="Panel" parent="HUD" unique_id=1958590898]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -92.5
+offset_right = 92.5
+offset_bottom = 81.0
+grow_horizontal = 2
+theme = SubResource("Theme_327gu")
+theme_override_styles/panel = SubResource("StyleBoxFlat_2ye8r")

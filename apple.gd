@@ -13,3 +13,7 @@ func _on_body_entered(_body: Node2D) -> void:
 
 func _disable_vollision() -> void:
 	collision_shape_2d.disabled = true
+
+func _on_animated_sprite_2d_animation_looped() -> void:
+	if animated_sprite_2d.animation == "collected":
+		queue_free()

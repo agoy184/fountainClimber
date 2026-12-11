@@ -190,10 +190,11 @@ texture_filter = 1
 position = Vector2(50, 52.000004)
 sprite_frames = SubResource("SpriteFrames_327gu")
 autoplay = "default"
-frame_progress = 0.8601888
+frame_progress = 0.94189703
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=613433972]
 position = Vector2(49, 52)
 shape = SubResource("CircleShape2D_2ye8r")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_looped" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_looped"]
