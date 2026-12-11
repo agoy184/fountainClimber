@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://t36t34exrfv3" path="res://assets/Tilemap/Terrain (16x16).png" id="1_qayhv"]
 [ext_resource type="PackedScene" uid="uid://b172wq3t46muq" path="res://player.tscn" id="2_ndhg3"]
 [ext_resource type="PackedScene" uid="uid://dd3howblimxvy" path="res://shrimp.tscn" id="4_e5u8s"]
+[ext_resource type="PackedScene" uid="uid://bq1yw042pvwy5" path="res://crab.tscn" id="5_rix17"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ndhg3"]
 texture = ExtResource("1_qayhv")
@@ -187,3 +188,6 @@ position = Vector2(111, 72)
 
 [node name="Shrimp" parent="." unique_id=1903745922 instance=ExtResource("4_e5u8s")]
 position = Vector2(945, 594)
+
+[node name="Crab" parent="." unique_id=1024790174 instance=ExtResource("5_rix17")]
+position = Vector2(440, 250)
