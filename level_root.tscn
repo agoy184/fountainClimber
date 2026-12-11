@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://0roay556f8wd" path="res://apple.tscn" id="1_ae7j8"]
 [ext_resource type="Texture2D" uid="uid://t36t34exrfv3" path="res://assets/Tilemap/Terrain (16x16).png" id="1_qayhv"]
 [ext_resource type="PackedScene" uid="uid://b172wq3t46muq" path="res://player.tscn" id="2_ndhg3"]
-[ext_resource type="PackedScene" uid="uid://dd3howblimxvy" path="res://shrimp.tscn" id="4_e5u8s"]
 [ext_resource type="PackedScene" uid="uid://bq1yw042pvwy5" path="res://crab.tscn" id="5_rix17"]
 [ext_resource type="AudioStream" uid="uid://rbprvu266g3k" path="res://assets/Fountain Climber Theme (With Start of B Section).mp3" id="6_oufh0"]
 
@@ -188,9 +187,6 @@ tile_set = SubResource("TileSet_327gu")
 
 [node name="Player" parent="." unique_id=2014485766 instance=ExtResource("2_ndhg3")]
 position = Vector2(111, 72)
-
-[node name="Shrimp" parent="." unique_id=1903745922 instance=ExtResource("4_e5u8s")]
-position = Vector2(945, 594)
 
 [node name="Apple" parent="." unique_id=1013487288 instance=ExtResource("1_ae7j8")]
 position = Vector2(638, 336)

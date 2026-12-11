@@ -4,3 +4,5 @@ res://crab.tscn
 res://player.tscn
 res://apple.tscn
 res://apple.gd
+res://main.tscn
+res://main.gd

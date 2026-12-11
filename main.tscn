@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dug6i4sdhy18v"]
 
+[ext_resource type="Script" uid="uid://ririh4g552l3" path="res://main.gd" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://b172wq3t46muq" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://do3j3bhosvgxo" path="res://icon.svg" id="2_0xm2m"]
 
@@ -7,6 +8,7 @@
 size = Vector2(128, 128)
 
 [node name="Main" type="Node" unique_id=1013245212]
+script = ExtResource("1_h2yge")
 
 [node name="Player" parent="." unique_id=2014485766 instance=ExtResource("1_ig7tw")]
 position = Vector2(56, 12)
