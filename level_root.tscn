@@ -2,8 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://ybh1hukuoq6t" path="res://assets/Blue.png" id="1_4d4qa"]
 [ext_resource type="PackedScene" uid="uid://0roay556f8wd" path="res://apple.tscn" id="1_ae7j8"]
+[ext_resource type="Script" uid="uid://ririh4g552l3" path="res://main.gd" id="1_q30kq"]
 [ext_resource type="Texture2D" uid="uid://t36t34exrfv3" path="res://assets/Tilemap/Terrain (16x16).png" id="1_qayhv"]
 [ext_resource type="PackedScene" uid="uid://b172wq3t46muq" path="res://player.tscn" id="2_ndhg3"]
+[ext_resource type="PackedScene" uid="uid://1wqamh4tk628" path="res://exit.tscn" id="4_ae7j8"]
 [ext_resource type="PackedScene" uid="uid://bq1yw042pvwy5" path="res://crab.tscn" id="5_rix17"]
 [ext_resource type="AudioStream" uid="uid://rbprvu266g3k" path="res://assets/Fountain Climber Theme (With Start of B Section).mp3" id="6_oufh0"]
 
@@ -179,7 +181,13 @@ corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 shadow_size = 5
 
+[sub_resource type="SystemFont" id="SystemFont_d72uq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_327gu"]
+font = SubResource("SystemFont_d72uq")
+
 [node name="LevelRoot" type="Node2D" unique_id=1429267462]
+script = ExtResource("1_q30kq")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1019167790]
 anchors_preset = 15
@@ -202,6 +210,9 @@ tile_set = SubResource("TileSet_327gu")
 [node name="Player" parent="." unique_id=2014485766 instance=ExtResource("2_ndhg3")]
 position = Vector2(111, 72)
 
+[node name="Exit" parent="." unique_id=1746263833 instance=ExtResource("4_ae7j8")]
+position = Vector2(1188, 574)
+
 [node name="Apple" parent="." unique_id=1013487288 instance=ExtResource("1_ae7j8")]
 position = Vector2(638, 336)
 scale = Vector2(2, 2)
@@ -216,6 +227,7 @@ autoplay = true
 [node name="HUD" type="CanvasLayer" parent="." unique_id=997666524]
 
 [node name="ScorePanel" type="Panel" parent="HUD" unique_id=1958590898]
+visible = false
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -225,3 +237,12 @@ offset_bottom = 81.0
 grow_horizontal = 2
 theme = SubResource("Theme_327gu")
 theme_override_styles/panel = SubResource("StyleBoxFlat_2ye8r")
+
+[node name="ScoreLabel" type="Label" parent="HUD/ScorePanel" unique_id=575213402]
+layout_mode = 0
+offset_right = 182.5
+offset_bottom = 82.0
+text = "Crab Apples: "
+label_settings = SubResource("LabelSettings_327gu")
+
+[connection signal="body_entered" from="Exit" to="." method="_on_exit_body_entered"]
