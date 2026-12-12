@@ -3,17 +3,23 @@ extends Node
 
 var level: int = 1
 var score: int = 0
+var current_level_root: Node = null
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	#current_level_root = get_node("LevelRoot")
-	#_load_level(level)
+	current_level_root = get_node("LevelRoot")
+	_load_level(level)
 	pass
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
+func _load_level(level_number: int) -> void:
+	if current_level_root:
+		current_level_root.queue_free()
+		
+		var level_path = "res://scenes/levels/level%s.tscn" % level_number
+		current_level_root = load(level_path).instantiate()
+		add_child(current_level_root)
+		current_level_root.name = "LevelRoot"
+		
 func _setup_level() -> void:
 	var exit = $LevelRoot.get_node_or_null("Exit")	
 	if exit:
