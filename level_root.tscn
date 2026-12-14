@@ -369,10 +369,10 @@ position = Vector2(662, -1912.0001)
 scale = Vector2(2.96875, 2.5234375)
 sprite_frames = SubResource("SpriteFrames_327gu")
 autoplay = "default"
-frame_progress = 0.24257234
+frame_progress = 0.59376013
 
 [node name="Player" parent="." unique_id=2014485766 instance=ExtResource("2_ndhg3")]
-position = Vector2(656, -2235)
+position = Vector2(109, 616)
 
 [node name="Apple" parent="." unique_id=1013487288 instance=ExtResource("1_ae7j8")]
 position = Vector2(560, -2159)
