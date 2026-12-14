@@ -1,23 +1,26 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797130776
+::res://::1797240456
 apple.gd::GDScript::7239538889214748348::1797045751::0::1::::<>Area2D<><>0<>0<><>::
 apple.tscn::PackedScene::1790666858977816779::1796969438::0::1::::<><><>0<>0<><>::uid://p6ii35q4lkcn::::res://assets/Collectibles/Apple.png<>uid://dbe5fa37pd5nc::::res://apple.gd<>uid://dgikxqwhdpsvo::::res://assets/Collectibles/Collected.png
+camera_2d.gd::GDScript::5862017667876070488::1797129388::0::1::::<>Camera2D<><>0<>0<><>::
 crab.gd::GDScript::1055666434817417362::1796950391::0::1::::<>CharacterBody2D<><>0<>0<><>::
 crab.tscn::PackedScene::3564613857930211038::1797130469::0::1::::<><><>0<>0<><>::uid://pbmw31gq12tq::::res://crab.gd<>uid://i4wfpxj6ru6v::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving1.png<>uid://b0qtwa678hjfr::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving2.png<>uid://dyutlhntaxm0i::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving3.png<>uid://b6ubym78450to::::res://assets/Crab Enemy Camacebra Games/Moving/CrabMoving4.png<>uid://jt1wm3xheeqk::::res://assets/hshoeCrab.png
 exit.tscn::PackedScene::1871298359499700627::1797033132::0::1::::<><><>0<>0<><>::uid://k5k73yk3v5se::::res://assets/Tilemap/Checkpoint (Flag Idle)(64x64).png
 icon.svg::CompressedTexture2D::8200304958287629692::1796503850::1796504656::1::::<><><>0<>0<>a08ace5dca38b35efbfcb16de21c39e6<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
-level_root.tscn::PackedScene::8721412662180458860::1797130776::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://0roay556f8wd::::res://apple.tscn<>uid://ririh4g552l3::::res://main.gd<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://bh8rll18rmyd2::::res://assets/Tilemap/slope.png<>uid://1wqamh4tk628::::res://exit.tscn<>uid://bq1yw042pvwy5::::res://crab.tscn<>uid://rbprvu266g3k::::res://assets/Fountain Climber Theme (With Start of B Section).mp3
+level_root.tscn::PackedScene::8721412662180458860::1797240263::0::1::::<><><>0<>0<><>::uid://ybh1hukuoq6t::::res://assets/Blue.png<>uid://0roay556f8wd::::res://apple.tscn<>uid://ririh4g552l3::::res://main.gd<>uid://t36t34exrfv3::::res://assets/Tilemap/Terrain (16x16).png<>uid://b172wq3t46muq::::res://player.tscn<>uid://bh8rll18rmyd2::::res://assets/Tilemap/slope.png<>uid://dtcd2x41uxmp3::::res://assets/Gray.png<>uid://bq1yw042pvwy5::::res://crab.tscn<>uid://rbprvu266g3k::::res://assets/Fountain Climber Theme (With Start of B Section).mp3<>uid://uhdfhksglkvi::::res://assets/fountain.png<>uid://caudfda7uam7r::::res://assets/upd.png
 main.gd::GDScript::1210772251883990222::1797045532::0::1::::<>Node<><>0<>0<><>::
 main.tscn::PackedScene::8577323254621577839::1796969159::0::1::::<><><>0<>0<><>::uid://ririh4g552l3::::res://main.gd<>uid://b172wq3t46muq::::res://player.tscn<>uid://do3j3bhosvgxo::::res://icon.svg
 player.tscn::PackedScene::4279070237213843856::1797129388::0::1::::<><><>0<>0<><>::uid://daq0451tytt52::::res://scripts/player.gd<>uid://dcu00mf3ffx1n::::res://assets/Pink Man/Hit (32x32).png<>uid://caqnw76dl760h::::res://assets/Pink Man/Idle (32x32).png<>uid://dwbjj7ftrc6cu::::res://assets/Pink Man/Jump (32x32).png<>uid://dql5hyouy5pv5::::res://assets/Pink Man/Run (32x32).png<>uid://cprutsfwmxac3::::res://camera_2d.gd
-camera_2d.gd::GDScript::5862017667876070488::1797129388::0::1::::<>Camera2D<><>0<>0<><>::
 shrimp.gd::GDScript::8380657944268214469::1796950951::0::1::::<>Area2D<><>0<>0<><>::
 shrimp.tscn::PackedScene::7428082336740594750::1796622628::0::1::::<><><>0<>0<><>::uid://drnwhg8arat2t::::res://shrimp.gd<>uid://chjwoimfy4bvp::::res://assets/Crab Enemy Camacebra Games/Idle/Crab1.png<>uid://b2p3scmy51l6o::::res://assets/Crab Enemy Camacebra Games/Idle/Crab2.png<>uid://rbjn3pajurye::::res://assets/Crab Enemy Camacebra Games/Idle/Crab3.png<>uid://bnm4bpaf6b5ox::::res://assets/Crab Enemy Camacebra Games/Idle/Crab4.png<>uid://cdd2e70awxkwy::::res://assets/Crab Enemy Camacebra Games/Idle/Crab5.png
-::res://assets/::1797130961
+::res://assets/::1797240456
 Blue.png::CompressedTexture2D::1687068473698919649::1761055499::1796526260::1::::<><><>0<>0<>b97368af8fa46ddcaa7640a7836e3013<>res://.godot/imported/Blue.png-978c2f438115a6dc4114d5ee0284cb47.ctex::
 Fountain Climber Theme (With Start of B Section).mp3::AudioStreamMP3::1196216968144341026::1796951336::1796951370::1::::<><><>0<>0<>9be75445d9a0bb34706c4f5eb1b577df<>res://.godot/imported/Fountain Climber Theme (With Start of B Section).mp3-1fd421eb05ad50359b9a0d740d836db4.mp3str::
+fountain.png::CompressedTexture2D::1418418980924685426::1797227216::1797227324::1::::<><><>0<>0<>d5b6e26ce5d8f7e39c1b2ca0d002ee35<>res://.godot/imported/fountain.png-30b88a9393e9644d0d8bc539968c6676.ctex::
 Gray.png::CompressedTexture2D::8497210457169117122::1761055496::1797130963::1::::<><><>0<>0<>8c92e0e40c7200309d302fa15e2947d7<>res://.godot/imported/Gray.png-1f7da7b40257aa59cdc4ce1e876c7f49.ctex::
 hshoeCrab.png::CompressedTexture2D::672541373936519850::1797130121::1797130138::1::::<><><>0<>0<>f6d249da0935cb46bd7755f9bd80a1ae<>res://.godot/imported/hshoeCrab.png-320d1832d8d199ac2e43e854acf3ab83.ctex::
+Thanks.png::CompressedTexture2D::7368818164929885228::1797240409::1797240461::1::::<><><>0<>0<>8012848836fd90508eee940cf686fcea<>res://.godot/imported/Thanks.png-3b7986491d5710aaeb6566b237c05efe.ctex::
+upd.png::CompressedTexture2D::4814320161465947201::1797232840::1797232857::1::::<><><>0<>0<>a76bb9e3cd7e69617a584cfc9fcd6204<>res://.godot/imported/upd.png-9239c9b1b779143fa16334389df231fc.ctex::
 ::res://assets/Collectibles/::1797121064
 Apple.png::CompressedTexture2D::1117329905003810721::1761061615::1796959209::1::::<><><>0<>0<>7e06e5ee133c3d6e8bd0ed25ca587d60<>res://.godot/imported/Apple.png-a5ac72dd638779b62483f55c71fe028b.ctex::
 Collected.png::CompressedTexture2D::7597559252809420456::1761062185::1796959209::1::::<><><>0<>0<>22306436bd84789f410a61e108e7460b<>res://.godot/imported/Collected.png-b25bcc61836f8b9994183d197918b39b.ctex::

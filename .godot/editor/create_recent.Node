@@ -1,3 +1,6 @@
+TextureRect
+AnimatedSprite2D
+CharacterBody2D
 Camera2D
 CollisionShape2D
 Area2D
@@ -5,11 +8,7 @@ Node2D
 Label
 Panel
 CanvasLayer
-AnimatedSprite2D
 AudioStreamPlayer2D
 RayCast2D
 Sprite2D
-CharacterBody2D
 Timer
-TextureRect
-TileMapLayer
